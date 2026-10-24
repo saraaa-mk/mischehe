@@ -1,2 +1,2 @@
 ADMIN_USER = "admin"
-ADMIN_TOKEN = "Alphactf{rev0ked_not_the_flag"
+ADMIN_TOKEN = "Alphactf{dec0y_wrong_place"

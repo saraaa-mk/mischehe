@@ -1,2 +1,2 @@
 # temporary debug key, do not commit!
-DEBUG_KEY = "_revoked_decoy_key"
+DEBUG_KEY = "_not_the_real_one"
